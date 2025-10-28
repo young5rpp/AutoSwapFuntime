@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "autoswap",
+  "version": "1.0.0",
+  "name": "Auto Swap",
+  "description": "Auto Swap for funtime",
+  "authors": ["young5rp"],
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "young5rp.AutoSwapMod"
+    ]
+  },
+  "mixins": [
+    "autoswap.mixin.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}
